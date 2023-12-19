@@ -1,7 +1,6 @@
-<h1 align="center">  
+<div align="center">  
     <img width="558px" height="500px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/intro-logo.png" alt="Logo" > 
-    <div align="center"> Is it in your DNA to collect ships? </div>
-</h1>
+</div>
 
 # FoxTech-DNA
 ${\LARGE\textsf{\color{#f11616}DNA}}$ 
@@ -14,4 +13,5 @@ As a reward for your cataloguing efforts you’ll be able to interact with a tra
   It also comes with a full inventory system to manage, charge and quick-sort all your items along with the option to transfer those across saves. But that’s not all. The feature list keeps growing as the development continues.
 
 
-You can find out more about some of the features by clicking on the links below:
+You can find out more about some of the features by clicking on the links below: <br/>
+* [Inventory Management](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Inventory-Management)
