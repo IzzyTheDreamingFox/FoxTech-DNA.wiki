@@ -2,7 +2,7 @@ One of the biggest features is inventory management.<br/>
 DNA presents you with a layout similar to that of the game where you can drag and drop items from one inventory to another or move them by right clicking an item and selecting the inventory where you want to move it to.<br/>
   
 <div  align="center">  
-    <img width="889px" height="500px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/inventories.PNG" alt="Inventory" >  
+    <img width="889px" height="542px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/inventories.PNG" alt="Inventory" >  
 </div >
 
 
