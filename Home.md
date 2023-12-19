@@ -15,3 +15,6 @@ As a reward for your cataloguing efforts you’ll be able to interact with a tra
 
 You can find out more about some of the features by clicking on the links below: <br/>
 * [Inventory Management](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Inventory-Management)
+* [Catalogue](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Catalogue)
+* [NOBANK](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/NOBANK)
+* [Properties](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Properties) 
