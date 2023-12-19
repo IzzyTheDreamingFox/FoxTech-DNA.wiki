@@ -1,4 +1,3 @@
- # Inventory Management
 One of the biggest features is inventory management.<br/>
 DNA presents you with a layout similar to that of the game where you can drag and drop items from one inventory to another or move them by right clicking an item and selecting the inventory where you want to move it to.<br/>
   
