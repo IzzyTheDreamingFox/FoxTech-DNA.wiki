@@ -12,9 +12,9 @@ Once completed you’ll be rewarded with a trading card that represents the data
  You can add more information such as the location you have found it, the galactic coordinates, system information and more. But this is entirely optional and up to you.
 
 <div  align="center">  
-    <img width="296px" height="180px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/ship-detail1.PNG" alt="detail1" > 
-    <img width="296px" height="180px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/ship-detail2.PNG" alt="detail2" > 
-    <img width="296px" height="180px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/ship-detail3.PNG" alt="detail3" >  
+    <img width="444px" height="271px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/ship-detail1.PNG" alt="detail1" > 
+    <img width="444px" height="271px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/ship-detail2.PNG" alt="detail2" > 
+    <img width="444px" height="271px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/ship-detail3.PNG" alt="detail3" >  
 </div >
 
 Once you have your card, and have the ship selected, press ‘transfer’ to transfer it to your hangar and save your changes.<br/>
