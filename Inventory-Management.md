@@ -28,11 +28,16 @@ You will be billed a number of units for whatever it cost the company to charge 
 
 ## Extendia+
 This service allows you to extend the size of your inventory similar to how the game would allow you to.<br/>
-The flat charge of 200000 will be charged for each slot you unlock this way. The same maximum price that the game charges you when wanting to upgrade an exosuit slot. Once you choose which slots to unlock, and if you have enough currency in the bank, you’ll be able to complete your purchase by pressing ‘buy’ in the bottom right of the screen.
+The flat charge of 200000 units will be charged for each slot you unlock this way. The same maximum price that the game charges you when wanting to upgrade an exosuit slot. Once you choose which slots to unlock, and if you have enough currency in the bank, you’ll be able to complete your purchase by pressing ‘buy’ in the bottom right of the screen.
+
 ## QuickCharge
 This service allows you to supercharge any tech slot of your choice… for a price.<br/>
 Since this is a very overpowered action you’ll be charged the same amount of nanites that it would take to upgrade an A class to an S class for each slot. A hefty 50000 nanites each. Once you choose which slots to charge, and if you have enough currency in the bank, you’ll be able to complete your purchase by pressing ‘buy’ in the bottom right of the screen.
 
+## Account Storage
+Instead of cheating in items, I present you the option to share items across different saves.<br/>
+ Want to start a new save but give it a nice starting boost? Then have your main account put some items in the account storage.<br/>
+ This way the items will be available across platforms and across save files. Then you can simply transfer them to your newly created save-file.
 
 
 
