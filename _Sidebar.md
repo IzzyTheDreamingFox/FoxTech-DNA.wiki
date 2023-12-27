@@ -22,3 +22,15 @@
 * [About](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Properties)
 * [Sorting Bases](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Properties#sorting-bases)
 * [Settlements](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Properties#settlement)
+
+**Hidden features**
+* [About](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Hidden-Features)
+* [Item Editor](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Hidden-Features#item-editor)
+* [Hangar Restoration](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Hidden-Features#hangar-restoration)
+* [Custom Ship Colours](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Hidden-Features#custom-ship-colours)
+ 
+**The process of setting custom colours for ships.**
+* [About](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/The-process-of-setting-custom-colours-for-ships.)
+
+
+
