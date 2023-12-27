@@ -30,7 +30,7 @@ This feature is disabled by default since it can be used to copy and sell tools/
 This feature can be found on the FoxTech page and is only visible if the user has ‘**Dev Mode**’ set to True in the settings. It was put in place to test out if the ship transfer saved the right customisation data in case of a custom coloured ship. In order to test this I made a quick UI to easily recolour ships. This feature will eventually be moved and refined in the future as a service that can be bought by using Units.
 Because it is not intended for public use, it is hidden behind the ‘Dev Mode’.
 
-If you’d like to know more about how this process of custom colouring works, or would like to do it yourself without using DNA, you can read more about it [here](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/The-process-of-setting-custom-colours-for-ships).
+If you’d like to know more about how this process of custom colouring works, or would like to do it yourself without using DNA, you can read more about it [here](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/The-process-of-setting-custom-colours-for-ships.).
 
 
 
