@@ -3,6 +3,7 @@
 
 **Inventory Management** 
 * [About](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Inventory-Management)
+* [Modded Inventory StackSizes](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Modded-Inventory-StackSize)
 * [QuickSort](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Inventory-Management#quicksort)
 * [QuickCharge](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Inventory-Management#quickcharge)
 * [Extendia+](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Inventory-Management#extendia)
