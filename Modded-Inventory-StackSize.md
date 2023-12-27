@@ -2,6 +2,8 @@ Due to the fact that inventory management is such a big feature of DNA I decided
 Specifically mods that alter the file called ‘**GCGAMEPLAYGLOBALS.GLOBAL.MBIN**’.
 Mods that alter items individually will not be supported.
 
+**Note: These settings don't alter the game itself. They are only there to make the inventory system behave in the same way as the game in case mods are installed.**
+
 ## Automated warning.
 I have added an automated check that triggers once a user enters the dashboard. This check will go through every inventory and see if any items currently in the save file don’t match to the default settings. If this is the case, a warning message will pop up asking you to set up the inventory stack limits. If you press ‘Yes’ you will be rerouted to the correct page to set them up.
 
