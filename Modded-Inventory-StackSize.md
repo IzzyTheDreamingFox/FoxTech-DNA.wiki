@@ -1,6 +1,6 @@
 Due to the fact that inventory management is such a big feature of DNA I decided to include basic support (as of v0.1.6-alpha) for mods that alter the stack sizes of products and substances.
 Specifically mods that alter the file called ‘**GCGAMEPLAYGLOBALS.GLOBAL.MBIN**’.
-Mods that alter items individually will not be supported
+Mods that alter items individually will not be supported.
 
 ## Automated warning.
 I have added an automated check that triggers once a user enters the dashboard. This check will go through every inventory and see if any items currently in the save file don’t match to the default settings. If this is the case, a warning message will pop up asking you to set up the inventory stack limits. If you press ‘Yes’ you will be rerouted to the correct page to set them up.
