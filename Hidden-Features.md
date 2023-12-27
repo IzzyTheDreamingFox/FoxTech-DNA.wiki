@@ -2,9 +2,9 @@ DNA has a couple of hidden features in place for the purpose of allowing users t
 
 These are the three biggest of these features:
 
-Item Editor.
-Hangar Restoration.
-Custom Ship Colours.
+* [Item Editor](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Hidden-Features#item-editor)<br>
+* [Hangar Restoration](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Hidden-Features#hangar-restoration)<br>
+* [Custom Ship Colours](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Hidden-Features#custom-ship-colours)<br>
 
 ## Item Editor.
 <div  align="center">  
