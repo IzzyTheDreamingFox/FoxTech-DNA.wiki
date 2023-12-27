@@ -39,5 +39,8 @@ Instead of cheating in items, I present you the option to share items across dif
  This way the items will be available across platforms and across save files. Then you can simply transfer them to your newly created save-file.
 
 
+## Modded Inventory StackSizes
+For more information on setting up the inventory system to work with a modded game check out this [entry](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Modded-Inventory-StackSize).
+
 
 
