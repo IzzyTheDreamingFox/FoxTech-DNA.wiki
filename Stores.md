@@ -9,6 +9,9 @@ To start with there are the following core stores:
 * [Astromining](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Stores#astromining)
 * [CHEMFUEL](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Stores#chemfuel)
 
+**Note:**
+The maximum trade amount of store offers is calculated according to how much items/currency you have in your inventory/bank.
+
 ## DeSter  
 <div  align="center">  
     <img width="889px" height="542px" src="https://github.com/IzzyTheDreamingFox/FoxTech-DNA/blob/main/images/store1.PNG" alt="store1" >  
