@@ -23,7 +23,7 @@
 * [Sorting Bases](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Properties#sorting-bases)
 * [Settlements](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Properties#settlement)
  
-**Properties**
+**Stores**
 * [About](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Stores)
  
 **Hidden features**
