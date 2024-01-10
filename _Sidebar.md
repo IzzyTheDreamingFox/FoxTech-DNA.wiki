@@ -22,7 +22,10 @@
 * [About](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Properties)
 * [Sorting Bases](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Properties#sorting-bases)
 * [Settlements](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Properties#settlement)
-
+ 
+**Properties**
+* [About](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Stores)
+ 
 **Hidden features**
 * [About](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Hidden-Features)
 * [Item Editor](https://github.com/IzzyTheDreamingFox/FoxTech-DNA/wiki/Hidden-Features#item-editor)
